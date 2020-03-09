@@ -9,11 +9,11 @@ For all workflows except the Ingest Only workflow, the following is required for
 * Content packages for each object to be processed, structured according to the workflow and made available at the external filesystem location specified in the manifest
 ### Content packages
 
-  * [Ingest Only](Ingest-only-workflow.md)
-  * [Kaplan (Generic PQC)](Kaplan-workflow.md)
-  * [Managed Masters (OPenn)](Managed-Masters-workflow.md)
-  * [Print at Penn](Print-at-Penn-workflow.md)
-  
+  * [Ingest Only](Ingest-only-workflow)
+  * [Kaplan (Generic PQC)](Kaplan-workflow)
+  * [Managed Masters (OPenn)](Managed-Masters-workflow)
+  * [Print at Penn](Print-at-Penn-workflow)
+
 
 * A CSV manifest with information for each object to be processed, one object described per row
   * [Example CSV manifests](examples/sample_manifests)
@@ -102,7 +102,7 @@ This workflow only performs the final step in the Colenda ingestion process, tha
 
 #### Manifest columns
 
-Because the objects are already in Colenda by the time they can be ingested to Fedora, this workflow does not take a CSV manifest, but rather an array of IDs.  See the ["ingest only note"](sample_manifests/ingest_only.md) in the sample manifests directory for more information.
+Because the objects are already in Colenda by the time they can be ingested to Fedora, this workflow does not take a CSV manifest, but rather an array of IDs.  See the ["ingest only note"](../examples/sample_manifests/ingest_only) in the sample manifests directory for more information.
 
 #### A note before getting started with Ingest Only
 

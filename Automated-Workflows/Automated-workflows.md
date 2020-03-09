@@ -12,6 +12,14 @@ For all workflows except the Ingest Only workflow, the following is required for
 * A CSV manifest with information for each object to be processed, one object described per row
   * [Manifest examples](sample_manifests)
 
+## Index
+
+  Examples of content packages for each workflow type:
+
+  * [Ingest Only](ingest_only.md)
+  * [Kaplan (Generic PQC)](kaplan.md)
+  * [Managed Masters (OPenn)](managed_masters.md)
+  * [Print at Penn](print_at_penn.md)
 
 ## Types of automated workflows
 

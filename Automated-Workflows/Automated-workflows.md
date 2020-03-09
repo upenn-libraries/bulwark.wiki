@@ -7,23 +7,16 @@ The [Colenda](https://colenda.library.upenn.edu/) software (hereafter referred t
 For all workflows except the Ingest Only workflow, the following is required for each object:
 
 * Content packages for each object to be processed, structured according to the workflow and made available at the external filesystem location specified in the manifest
-  * [Content package structure examples](content_package_structures)
-
-* A CSV manifest with information for each object to be processed, one object described per row
-  * [Manifest examples](sample_manifests)
-
-## Index
-
-### CSV manifests 
-
-  * [Example CSV manifests](examples/sample_manifests)
-
 ### Content packages
 
   * [Ingest Only](Ingest-only-workflow.md)
   * [Kaplan (Generic PQC)](Kaplan-workflow.md)
   * [Managed Masters (OPenn)](Managed-Masters-workflow.md)
   * [Print at Penn](Print-at-Penn-workflow.md)
+  
+
+* A CSV manifest with information for each object to be processed, one object described per row
+  * [Example CSV manifests](examples/sample_manifests)
 
 ## Types of automated workflows
 

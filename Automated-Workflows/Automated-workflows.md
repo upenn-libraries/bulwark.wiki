@@ -14,12 +14,16 @@ For all workflows except the Ingest Only workflow, the following is required for
 
 ## Index
 
-  Examples of content packages for each workflow type:
+### CSV manifests 
 
-  * [Ingest Only](ingest_only.md)
-  * [Kaplan (Generic PQC)](kaplan.md)
-  * [Managed Masters (OPenn)](managed_masters.md)
-  * [Print at Penn](print_at_penn.md)
+  * [Example CSV manifests](examples/sample_manifests)
+
+### Content packages
+
+  * [Ingest Only](Ingest-only-workflow.md)
+  * [Kaplan (Generic PQC)](Kaplan-workflow.md)
+  * [Managed Masters (OPenn)](Managed-Masters-workflow.md)
+  * [Print at Penn](Print-at-Penn-workflow.md)
 
 ## Types of automated workflows
 

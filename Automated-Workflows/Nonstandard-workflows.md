@@ -1,5 +1,3 @@
-# README for `colenda_workflow_scripts`
-
 ## Non-standard automated workflows
 
 This workflow borrows from the AutomatedWorkflows::Kaplan workflow.  It is intended for processing objects such as Marian Anderson Collection objects that are staged for automatic processing on sceti-completed or scanstore-rescue shares.

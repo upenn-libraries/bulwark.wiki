@@ -13,6 +13,7 @@ For all workflows except the Ingest Only workflow, the following is required for
   * [Kaplan (Generic PQC)](Kaplan-workflow)
   * [Managed Masters (OPenn)](Managed-Masters-workflow)
   * [Print at Penn](Print-at-Penn-workflow)
+  * [Non-standard automated workflows](Nonstandard-workflows)
 
 
 * A CSV manifest with information for each object to be processed, one object described per row
@@ -291,3 +292,7 @@ agent = AutomatedWorkflows::Agent.new(AutomatedWorkflows::IngestOnly,
 #####
 agent.proceed
 ```
+
+### ***IMPORTANT***:
+
+After objects are ingested, use the [`marmite_harvest`](https://github.com/upenn-libraries/marmite_harvest) script to generate the IIIF manifests in order for images to appear in the front-end of Colenda.

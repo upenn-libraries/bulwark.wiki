@@ -30,11 +30,11 @@ Transform the path to be correct.  First exit the console and inspect the filesy
 
 Create a Ruby script to run in the `colenda_web` Docker container for en masse transformation.  
 
-* [Example script for source substitution from Kaplan to scanstore-rescue](../examples/ruby/change_endpoints_base.rb)
+* [Example script for source substitution from Kaplan to scanstore-rescue](examples/ruby/change_endpoints_base.rb)
 
 Note: By default, the `assets` endpoint type for Kaplan is configured to look in a subdirectory called `data` in each object's source path.  This should be removed for non-Kaplan items during this process.
 
-* [Example script for "data" directory removal for non-Kaplan items](../examples/ruby/change_endpoints_assets.rb)
+* [Example script for "data" directory removal for non-Kaplan items](examples/ruby/change_endpoints_assets.rb)
 
 Execute the script:
 
@@ -50,7 +50,7 @@ Where `$SCRIPT` is the name of the Ruby script in the container to be executed w
 
 Reset the `problems` attribute for each endpoint to an empty hash.  Save each endpoint and its parent repo.
 
-* [Example syntax in lines 8 through 10 of this script](../examples/ruby/change_endpoints_assets.rb)
+* [Example syntax in lines 8 through 10 of this script](examples/ruby/change_endpoints_assets.rb)
 
 ---
 

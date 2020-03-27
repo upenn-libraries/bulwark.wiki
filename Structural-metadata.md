@@ -16,7 +16,7 @@ Repo.find($REPO_ID).images_to_render['iiif'].present?
 
 ## Updating for display
 
-An optional Repo method in Colenda, `set_image_data`, is available to extract metadata from preservation XML. [Example object in Colenda with structural descriptive metadata in metadata sources, preserved in XML and exposed in the front-end: [In libros magnorum moralium questiones selecte [manuscript]. - ark:/81431/p3q59n](https://colenda.library.upenn.edu/catalog/81431-p3q59n).
+An optional Repo method in Colenda, `set_image_data`, is available to extract metadata from preservation XML. [Example object in Colenda with structural descriptive metadata in metadata sources, preserved in XML and exposed in the front-end](https://colenda.library.upenn.edu/catalog/81431-p3q59n).
 
 The above check will pass for objects with IIIF-compliant image metadata serialized on the repo but the  `set_image_data` method will break when additional structural metadata isn't available.  The anticipated error message should be something like the following:
 
@@ -27,7 +27,15 @@ NoMethodError: undefined method `user_defined_mappings' for nil:NilClass
 from /home/app/webapp/app/models/repo.rb:385:in `set_image_data'
 ```
 
-* [Example script for updating a range of repos with available structural metadata](examples/ruby/set_image_data)
+* [Example script for updating a range of repos with available structural metadata](examples/ruby/set_image_data.rb)
+
+Regenerate the IIIF manifest after the `set_image_data` method is complete.  Example:
+
+```bash
+curl http://mdproc.library.upenn.edu:9292/records/$FEDORA_NAME/create?format=iiif_presentation
+```
+
+Where `$FEDORA_NAME` is the Fedora-formatted identifier name of the repo being processed.
 
 ### Example displays
 
@@ -45,7 +53,7 @@ Default, no additional structural metadata:
 
 ## Recording new metadata
 
-Repos can have additional metadata recorded from associated metadata sources that have data in any of the following attributes:
+Repos can have additional metadata recorded from associated metadata sources that have data in any of the following attributes in their `user_defined_mappings` attribute hash:
 
 * page_number
 * file_name

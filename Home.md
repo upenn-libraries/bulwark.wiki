@@ -5,8 +5,6 @@ This repo contains documentation of various processes/workflows/things that need
 ## Table of contents
 
 * [Adding/changing "Featured Items" on the Colenda homepage](Featured-items)
-* [Generating IIIF manifests (**refreshable every 24 hours**)](https://github.com/upenn-libraries/marmite_harvest)
-* [Nonstandard workflows](Automated-Workflows/Nonstandard-workflows)
 * [Processing batches](Processing-batches)
 * [Enhanced structural metadata](Structural-metadata)
 * [Minting PQC arks](https://github.com/upenn-libraries/pqc_arks)
